@@ -1,3 +1,5 @@
+[English](README_EN.md) | [Deutsch](README_DE.md) | 中文
+
 # F-22 Raptor 三维结构观察台
 
 可交互的 F-22 猛禽三维结构教学应用：程序化精细建模、31 个可独立选择的部件、0–100% 可逆爆炸分解、部件教学面板与辅助观察功能。
@@ -49,3 +51,10 @@ src/
 - 外形为程序化建模，依据公开尺寸（机长约 18.9 m、翼展约 13.56 m、机高约 5.08 m）与公开几何角度（主翼前缘后掠 42°、后缘前掠 17°、垂尾外倾约 28°）近似；截面形状与舵面分块比例为依据图片的估计，不是官方 CAD。
 - 雷达、座舱、油箱、发动机内部、武器舱、航炮、起落架为教学示意，不代表真实内部布置。
 - 未使用第三方模型文件，不涉及模型授权。
+
+## 公开参考与限制
+
+- 尺寸参考：机长约 18.90 m、翼展约 13.56 m、机高约 5.08 m；F-22 官方资料还支持两台 F119-PW-100 发动机和二维推力矢量喷管。
+- 参考来源：[美国空军 F-22 Fact Sheet](https://www.af.mil/About-Us/Fact-Sheets/Display/Article/104506/f-22-raptor/About-Us/f-22-raptor/) 和 [Lockheed Martin F-22 Product Card](https://www.lockheedmartin.com/content/dam/lockheed-martin/aero/documents/f22/F-22-Product-Card.pdf)。
+- 模型的截面、内部布局、蒙皮纹理、雷达/座舱/武器舱等是教学示意；不要将其理解为官方 CAD、真实维修结构或工程数据。未逐条有来源的角度、缝隙和细节均应视为近似。
+- 本次审计在 Linux 云环境执行了 `npm ci`、`npm run typecheck` 和 `npm run build`，均通过。仓库没有测试脚本或 GitHub Actions，因此没有声称浏览器/WebGL 验收。
